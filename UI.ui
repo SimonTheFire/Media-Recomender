@@ -25,6 +25,9 @@
   <property name="windowTitle">
    <string>Media Recomender</string>
   </property>
+  <property name="autoFillBackground">
+   <bool>false</bool>
+  </property>
   <property name="styleSheet">
    <string notr="true">background-color: rgb(170, 0, 0);</string>
   </property>
